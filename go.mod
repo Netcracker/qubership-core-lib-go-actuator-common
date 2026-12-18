@@ -1,6 +1,6 @@
 module github.com/netcracker/qubership-core-lib-go-actuator-common/v2
 
-go 1.26.5
+go 1.27.0
 
 retract (
 	v2.10.0 // Published by error.
@@ -14,7 +14,7 @@ retract (
 )
 
 require (
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.1
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
 	github.com/stretchr/testify v1.12.1
