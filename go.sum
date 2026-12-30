@@ -29,6 +29,8 @@ github.com/eapache/queue v1.1.0 h1:YOEu7KNc61ntiQlcEeUIoDTJ2o8mQznoNvUhiigpIqc=
 github.com/eapache/queue v1.1.0/go.mod h1:6eCeP0CKFpHLu8blIFXhExK/dRa7WDZfr6jVFPTqq+I=
 github.com/failsafe-go/failsafe-go v0.9.8 h1:NzahTEc+vg6FqCJV0Sy9mgwcaCemB81c8iSHWTF/urU=
 github.com/failsafe-go/failsafe-go v0.9.8/go.mod h1:wMKUFRbxxjWwvwhJttSiim9BaQssrlZV4lk0IwPkwUc=
+github.com/failsafe-go/failsafe-go v0.9.9 h1:UrufRz2LwvuWQHntg4xM7DaOhOhQkoYLTdF7vEV/sNw=
+github.com/failsafe-go/failsafe-go v0.9.9/go.mod h1:wMKUFRbxxjWwvwhJttSiim9BaQssrlZV4lk0IwPkwUc=
 github.com/fsnotify/fsnotify v1.10.1 h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=
 github.com/fsnotify/fsnotify v1.10.1/go.mod h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo=
 github.com/go-logr/logr v1.2.2/go.mod h1:jdQByPbusPIv2/zmleS9BjJVeZ6kBagPoEUsqbVz/1A=
@@ -120,6 +122,8 @@ github.com/netcracker/qubership-core-lib-go/v3 v3.16.1 h1:oeQCrKmWiMxsXU71eNumQ/
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.1/go.mod h1:RLxgpe4zmJqeK1M23fpr/gbGX3QW4DP2m5ETQXnfk1I=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.2 h1:y/z9plnnvidytY1ApSDQOty0Lp2JqiGAeWH98QPhm1c=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.2/go.mod h1:x2NGSiR8Jmbkuaqzn0/Uw1N1Hg3oIZEfPUNaR6naxO0=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.3 h1:+fPUMMf1YoVexs/cDVZgkH1WHsctbQQehZu1jnRyjr8=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.3/go.mod h1:xh9OFxZR3lRP3sVf4taX8N0SdzeIvpdhFgOEp/N43Dk=
 github.com/onsi/ginkgo/v2 v2.11.0 h1:WgqUCUt/lT6yXoQ8Wef0fsNn5cAuMK7+KT9UFRz2tcU=
 github.com/onsi/ginkgo/v2 v2.11.0/go.mod h1:ZhrRA5XmEE3x3rhlzamx/JJvujdZoJ2uvgI7kR0iZvM=
 github.com/onsi/gomega v1.27.10 h1:naR28SdDFlqrG6kScpT8VWpu1xWY5nJRCF3XaYyBjhI=
